@@ -1,0 +1,8 @@
+opencv-python
+fer
+tensorflow
+pyttsx3
+customtkinter
+pillow
+matplotlib
+pandas
